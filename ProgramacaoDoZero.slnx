@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/DBScript/">
+    <File Path="ScriptCriacao.sql" />
+  </Folder>
+  <Project Path="ProgramacaoDoZero/ProgramacaoDoZero.csproj" />
+</Solution>
